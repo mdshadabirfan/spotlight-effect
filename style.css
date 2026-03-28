@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  color: #fafafa;
+}
+
+:root {
+  --x: 400px;
+  --y: 400px;
+}
+main {
+  width: 100%;
+  height: 100%;
+  background: url(./Fig+6_RedHook_2020.jpg);
+  background-position: center;
+  background-size: cover;
+}
+main #box {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+  circle 180px at var(--x) var(--y),
+  rgba(0, 0, 0, 0.3) 0%,
+  rgba(0, 0, 0, 0.6) 50%,
+  rgba(0, 0, 0, 0.95) 100%
+);
+  position: relative;
+  overflow: hidden;
+}
+main #box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+  background: radial-gradient(
+    circle 200px at var(--x) var(--y),
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0.4) 20%,
+    rgba(255, 255, 255, 0.15) 40%,
+    transparent 70%
+  );
+    mix-blend-mode: screen;
+  pointer-events: none;
+}
