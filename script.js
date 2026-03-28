@@ -15,7 +15,6 @@ box.addEventListener("mousemove", (e) => {
 });
 
 function animate() {
-    // smooth follow (lerp)
     currentX += (mouseX - currentX) * 0.1;
     currentY += (mouseY - currentY) * 0.1;
 
